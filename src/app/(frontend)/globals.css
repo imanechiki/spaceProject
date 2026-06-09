@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: 'Satoshi';
+    src: url('/fonts/Satoshi-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Satoshi';
+    src: url('/fonts/Satoshi-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Satoshi';
+    src: url('/fonts/Satoshi-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --background: #ffffff;
+    --foreground: #000000;
+    --muted: #707070;
+    --border: #e5e5e5;
+    --ring: #9B9B9B;
+    --radius: 0.2rem;
+    --silver: #B0B0B0;
+    --gray: #656565;
+    --font-satoshi: 'Satoshi';
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-satoshi);
+  }
+
+  body {
+    @apply bg-background text-foreground min-h-[100vh] flex flex-col font-satoshi text-[18px] leading-[25px];
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  
+  * {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: unset;
+    font-weight: unset;
+  }
+
+  h1{
+    @apply text-[32px]  lg:text-6xl tracking-[-0.06em] leading-none;
+  }
+  h2 {
+    @apply text-2xl  lg:text-[50px] tracking-[-0.06em] leading-none;
+  }
+  h3 {
+    @apply text-xl  lg:text-[32px] tracking-[-0.06em] leading-none;
+  }
+  h4 {
+    @apply text-lg  lg:text-[28px] tracking-[0.06em] leading-none;
+  }
+  h5 {
+    @apply text-base lg:text-2xl tracking-[-0.06em] leading-none;
+  }
+  h6 {
+    @apply text-[15px]  lg:text-lg tracking-[-0.06em] leading-none;
+  }
+  p {
+    @apply font-normal text-base md:text-lg  tracking-[-0.02em] text-gray;
+  }
+
+  .payload-richtext ul {
+    @apply list-disc pl-2;
+  }
+  .payload-richtext ol {
+    @apply list-decimal pl-2;
+  }
+ 
+}
+
+.payload-richtext a,
+.payload-richtext .prose a,
+.prose .payload-richtext a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+.payload-richtext h1>strong{
+  font-weight: 500 ; 
+}
+
+.hero-gradient {
+  background: linear-gradient(180deg, #0D0D0D 0%, rgba(13, 13, 13, 0) 100%);
+}
+
+.overlay {
+  background: rgba(19, 67, 113, 0.4);
+  filter: blur(100px);
+}
+.tracks-card-overlay {
+  background: rgba(19, 67, 113, 0.6);
+  filter: blur(100px);
+}
+
+.location-overlay {
+  background: rgba(19, 67, 113, 0.6);
+  filter: blur(100px);
+}
+
+@keyframes hero-scale-in {
+  from {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-hero-scale-in {
+  animation: hero-scale-in 1.2s ease-out forwards;
+}
+
