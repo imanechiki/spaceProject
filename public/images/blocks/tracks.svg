@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#F8FAFC" rx="8"/>
+  <rect x="1" y="1" width="398" height="198" fill="none" stroke="#E2E8F0" stroke-width="2" rx="8"/>
+  
+  <!-- Eyebrow with line -->
+  <line x1="20" y1="25" x2="45" y2="25" stroke="#94A3B8" stroke-width="1"/>
+  <text x="52" y="28" font-family="Arial, sans-serif" font-size="8" fill="#64748B">Tracks</text>
+  
+  <!-- Heading -->
+  <text x="20" y="50" font-family="serif" font-size="14" font-style="italic" font-weight="bold" fill="#0F172A">Arrive &amp; Drive</text>
+  <text x="108" y="50" font-family="serif" font-size="14" fill="#0F172A"> with Coaches</text>
+  
+  <!-- Left cards -->
+  <rect x="20" y="65" width="160" height="38" fill="#F3F4F6" rx="4"/>
+  <text x="28" y="80" font-family="Arial, sans-serif" font-size="9" font-weight="bold" font-style="italic" fill="#0F172A">Track 1</text>
+  <rect x="28" y="86" width="140" height="3" fill="#CBD5E1" rx="1"/>
+  <rect x="28" y="92" width="120" height="3" fill="#CBD5E1" rx="1"/>
+  
+  <rect x="20" y="108" width="160" height="38" fill="#F3F4F6" rx="4"/>
+  <text x="28" y="123" font-family="Arial, sans-serif" font-size="9" font-weight="bold" font-style="italic" fill="#0F172A">Track 2</text>
+  <rect x="28" y="129" width="140" height="3" fill="#CBD5E1" rx="1"/>
+  <rect x="28" y="135" width="120" height="3" fill="#CBD5E1" rx="1"/>
+  
+  <rect x="20" y="151" width="160" height="38" fill="#F3F4F6" rx="4"/>
+  <text x="28" y="166" font-family="Arial, sans-serif" font-size="9" font-weight="bold" font-style="italic" fill="#0F172A">Track 3</text>
+  <rect x="28" y="172" width="140" height="3" fill="#CBD5E1" rx="1"/>
+  <rect x="28" y="178" width="120" height="3" fill="#CBD5E1" rx="1"/>
+  
+  <!-- Right image placeholder (track shape) -->
+  <rect x="200" y="65" width="180" height="124" fill="#E2E8F0" rx="4"/>
+  <ellipse cx="290" cy="127" rx="60" ry="40" fill="none" stroke="#94A3B8" stroke-width="8"/>
+  <path d="M250 127 L330 127" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+</svg>

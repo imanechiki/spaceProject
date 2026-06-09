@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#F8FAFC" rx="8"/>
+  <rect x="1" y="1" width="398" height="198" fill="none" stroke="#E2E8F0" stroke-width="2" rx="8"/>
+  <!-- Title -->
+  <rect x="160" y="15" width="80" height="16" rx="3" fill="#1E293B"/>
+  <!-- FAQ Item 1 - Expanded -->
+  <rect x="30" y="45" width="340" height="60" rx="6" fill="white" stroke="#E2E8F0"/>
+  <rect x="45" y="55" width="200" height="10" rx="2" fill="#1E293B"/>
+  <rect x="45" y="75" width="280" height="6" rx="2" fill="#94A3B8"/>
+  <rect x="45" y="87" width="240" height="6" rx="2" fill="#94A3B8"/>
+  <path d="M345 55 L355 55 L350 65 Z" fill="#4F46E5"/>
+  <!-- FAQ Item 2 - Collapsed -->
+  <rect x="30" y="115" width="340" height="35" rx="6" fill="white" stroke="#E2E8F0"/>
+  <rect x="45" y="127" width="180" height="10" rx="2" fill="#1E293B"/>
+  <path d="M345 127 L355 137 L350 127 Z" fill="#94A3B8" transform="rotate(180 350 132)"/>
+  <!-- FAQ Item 3 - Collapsed -->
+  <rect x="30" y="158" width="340" height="35" rx="6" fill="white" stroke="#E2E8F0"/>
+  <rect x="45" y="170" width="160" height="10" rx="2" fill="#1E293B"/>
+  <path d="M345 170 L355 180 L350 170 Z" fill="#94A3B8" transform="rotate(180 350 175)"/>
+</svg>

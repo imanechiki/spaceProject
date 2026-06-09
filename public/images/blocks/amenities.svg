@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#0F172A" rx="8"/>
+  <rect x="1" y="1" width="398" height="198" fill="none" stroke="#1E293B" stroke-width="2" rx="8"/>
+  
+  <!-- Eyebrow text -->
+  <text x="20" y="28" font-family="Arial, sans-serif" font-size="8" fill="#94A3B8" letter-spacing="1">AMENITIES</text>
+  
+  <!-- Heading -->
+  <text x="20" y="48" font-family="serif" font-size="14" fill="#F8FAFC">World-Class</text>
+  <text x="20" y="65" font-family="serif" font-size="14" font-style="italic" fill="#F8FAFC">Facilities</text>
+  
+  <!-- Amenity Card 1 -->
+  <rect x="20" y="80" width="100" height="105" fill="#334155" rx="8"/>
+  <!-- Image placeholder pattern -->
+  <rect x="20" y="80" width="100" height="60" fill="#475569" rx="8"/>
+  <rect x="20" y="132" width="100" height="8" rx="4" fill="none"/>
+  <!-- Glassmorphism content overlay -->
+  <rect x="26" y="115" width="88" height="64" fill="#F8FAFC" fill-opacity="0.15" rx="6" stroke="#F8FAFC" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="34" y="132" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC">Clubhouse</text>
+  <rect x="34" y="138" width="60" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  <rect x="34" y="144" width="50" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  <rect x="34" y="150" width="55" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  
+  <!-- Amenity Card 2 -->
+  <rect x="130" y="80" width="100" height="105" fill="#334155" rx="8"/>
+  <rect x="130" y="80" width="100" height="60" fill="#475569" rx="8"/>
+  <!-- Glassmorphism content overlay -->
+  <rect x="136" y="115" width="88" height="64" fill="#F8FAFC" fill-opacity="0.15" rx="6" stroke="#F8FAFC" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="144" y="132" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC">Garage Suites</text>
+  <rect x="144" y="138" width="55" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  <rect x="144" y="144" width="65" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  <rect x="144" y="150" width="45" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  
+  <!-- Amenity Card 3 -->
+  <rect x="240" y="80" width="100" height="105" fill="#334155" rx="8"/>
+  <rect x="240" y="80" width="100" height="60" fill="#475569" rx="8"/>
+  <!-- Glassmorphism content overlay -->
+  <rect x="246" y="115" width="88" height="64" fill="#F8FAFC" fill-opacity="0.15" rx="6" stroke="#F8FAFC" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="254" y="132" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC">Fine Dining</text>
+  <rect x="254" y="138" width="50" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  <rect x="254" y="144" width="60" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  <rect x="254" y="150" width="40" height="2" fill="#F8FAFC" fill-opacity="0.6" rx="1"/>
+  
+  <!-- Amenity Card 4 (partial, showing scroll continues) -->
+  <rect x="350" y="80" width="60" height="105" fill="#334155" rx="8"/>
+  <rect x="350" y="80" width="60" height="60" fill="#475569" rx="8"/>
+  <rect x="356" y="115" width="48" height="64" fill="#F8FAFC" fill-opacity="0.15" rx="6" stroke="#F8FAFC" stroke-opacity="0.3" stroke-width="0.5"/>
+  
+  <!-- Scroll indicator arrow -->
+  <polygon points="385,100 395,108 385,116" fill="#64748B" opacity="0.6"/>
+</svg>

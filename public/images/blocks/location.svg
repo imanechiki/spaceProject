@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#0F172A" rx="8"/>
+  <rect x="1" y="1" width="398" height="198" fill="none" stroke="#1E293B" stroke-width="2" rx="8"/>
+  
+  <!-- Left Column - Header and Description -->
+  <g>
+    <!-- Eyebrow -->
+    <line x1="20" y1="30" x2="40" y2="30" stroke="#64748B" stroke-width="1"/>
+    <text x="48" y="33" font-family="Arial, sans-serif" font-size="7" fill="#64748B">Our Location</text>
+    
+    <!-- Heading -->
+    <text x="20" y="55" font-family="serif" font-size="12" font-style="italic" fill="#F8FAFC">Central</text>
+    <text x="20" y="70" font-family="serif" font-size="12" fill="#F8FAFC">Location</text>
+    
+    <!-- Blue overlay glow effect -->
+    <ellipse cx="90" cy="120" rx="60" ry="40" fill="#134371" fill-opacity="0.4" filter="url(#blur)"/>
+    
+    <!-- Description text lines -->
+    <rect x="20" y="90" width="140" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="98" width="120" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="106" width="130" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="118" width="110" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="126" width="125" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="138" width="100" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="146" width="115" height="3" fill="#94A3B8" rx="1"/>
+    <rect x="20" y="154" width="90" height="3" fill="#94A3B8" rx="1"/>
+  </g>
+  
+  <!-- Right Column - Location Cards -->
+  <g>
+    <!-- Card 1 (Active - full opacity) -->
+    <rect x="200" y="20" width="180" height="50" fill="#F8FAFC" rx="6"/>
+    <rect x="206" y="26" width="38" height="38" fill="#CBD5E1" rx="4"/>
+    <text x="252" y="38" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#0F172A">Palatka Airport</text>
+    <text x="252" y="48" font-family="Arial, sans-serif" font-size="6" fill="#64748B">&lt; 0.1mi</text>
+    <rect x="252" y="52" width="80" height="2" fill="#CBD5E1" rx="1"/>
+    
+    <!-- Card 2 (Inactive - reduced opacity) -->
+    <rect x="200" y="78" width="180" height="50" fill="#F8FAFC" fill-opacity="0.3" rx="6"/>
+    <rect x="206" y="84" width="38" height="38" fill="#CBD5E1" fill-opacity="0.3" rx="4"/>
+    <text x="252" y="96" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#0F172A" fill-opacity="0.3">Downtown Palatka</text>
+    <text x="252" y="106" font-family="Arial, sans-serif" font-size="6" fill="#64748B" fill-opacity="0.3">3.5mi</text>
+    <rect x="252" y="110" width="70" height="2" fill="#CBD5E1" fill-opacity="0.3" rx="1"/>
+    
+    <!-- Card 3 (Inactive - reduced opacity) -->
+    <rect x="200" y="136" width="180" height="50" fill="#F8FAFC" fill-opacity="0.3" rx="6"/>
+    <rect x="206" y="142" width="38" height="38" fill="#CBD5E1" fill-opacity="0.3" rx="4"/>
+    <text x="252" y="154" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#0F172A" fill-opacity="0.3">Golf Course</text>
+    <text x="252" y="164" font-family="Arial, sans-serif" font-size="6" fill="#64748B" fill-opacity="0.3">4mi</text>
+    <rect x="252" y="168" width="60" height="2" fill="#CBD5E1" fill-opacity="0.3" rx="1"/>
+  </g>
+  
+  <!-- Blur filter definition -->
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="15"/>
+    </filter>
+  </defs>
+</svg>

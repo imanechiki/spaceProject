@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#F1F5F9" rx="8"/>
+  <rect x="1" y="1" width="398" height="198" fill="none" stroke="#E2E8F0" stroke-width="2" rx="8"/>
+  <rect x="40" y="25" width="320" height="150" rx="6" fill="#E2E8F0"/>
+  <!-- Image icon -->
+  <circle cx="120" cy="80" r="20" fill="#94A3B8"/>
+  <path d="M60 145 L140 90 L200 130 L260 85 L340 145 Z" fill="#94A3B8"/>
+  <!-- Play button overlay -->
+  <circle cx="200" cy="100" r="30" fill="white" opacity="0.9"/>
+  <path d="M190 85 L220 100 L190 115 Z" fill="#4F46E5"/>
+</svg>

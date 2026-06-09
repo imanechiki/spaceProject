@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#0F172A" rx="8"/>
+  <rect x="1" y="1" width="398" height="198" fill="none" stroke="#1E293B" stroke-width="2" rx="8"/>
+  
+  <!-- Background image area (right side) -->
+  <rect x="180" y="20" width="200" height="160" fill="#1E293B" rx="4"/>
+  <circle cx="280" cy="100" r="30" fill="#334155"/>
+  <polygon points="275,90 290,100 275,110" fill="#64748B"/>
+  
+  <!-- Content panel (left side) -->
+  <rect x="20" y="30" width="180" height="140" fill="#F8FAFC" rx="4"/>
+  
+  <!-- Title -->
+  <text x="30" y="55" font-family="serif" font-size="12" font-weight="normal" fill="#0F172A">Culture &amp;</text>
+  <text x="30" y="70" font-family="serif" font-size="12" font-weight="normal" fill="#0F172A">Community</text>
+  
+  <!-- Paragraph lines -->
+  <rect x="30" y="82" width="160" height="3" fill="#CBD5E1" rx="1"/>
+  <rect x="30" y="90" width="140" height="3" fill="#CBD5E1" rx="1"/>
+  <rect x="30" y="98" width="150" height="3" fill="#CBD5E1" rx="1"/>
+  
+  <!-- Subheading -->
+  <text x="30" y="120" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0F172A">Beyond The Track</text>
+  
+  <!-- More text lines -->
+  <rect x="30" y="128" width="130" height="3" fill="#CBD5E1" rx="1"/>
+  <rect x="30" y="136" width="120" height="3" fill="#CBD5E1" rx="1"/>
+  
+  <!-- List items -->
+  <rect x="30" y="148" width="100" height="2" fill="#94A3B8" rx="1"/>
+  <rect x="30" y="154" width="110" height="2" fill="#94A3B8" rx="1"/>
+  <rect x="30" y="160" width="95" height="2" fill="#94A3B8" rx="1"/>
+  
+  <!-- Image indicators -->
+  <circle cx="340" cy="165" r="3" fill="#64748B"/>
+  <rect x="350" y="162" width="12" height="6" fill="#F8FAFC" rx="3"/>
+  <circle cx="370" cy="165" r="3" fill="#64748B"/>
+</svg>
